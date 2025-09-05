@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recipe App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <h1>Recipe App</h1>
+        <span class="welcome-msg">Welcome, Foodie!</span>
+      </nav>
+    </header>
+    <main>
+      <section class="featured-recipes">
+        <h2>Recipe of the Day</h2>
+        <div id="featured-container"></div>
+      </section>
+      <section>
+        <div class="recipe-container">
+          <h2>Search Your Favorite Recipe</h2>
+          <form id="search-form">
+            <input
+              type="text"
+              placeholder="Search for recipes..."
+              class="searchBox"
+            />
+            <button type="submit" class="searchBtn">Search</button>
+          </form>
+        </div>
+        <div class="recipe-details" style="display: none;">
+          <button type="button" class="recipe-close-btn">&times;</button>
+          <!-- Recipe details will be injected here -->
+        </div>
+      </section>
+      <script src="script.js"></script>
+    </main>
+    <footer>
+      <div class="footer-content">
+        <p>&copy; 2025 Recipe App. Made with ❤️ by Harsh Jhunjhunwala.</p>
+      </div>
+    </footer>
+  </body>
+</html>
